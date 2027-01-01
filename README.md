@@ -18,7 +18,7 @@
 
 I'm **Sooryakiran**, a B.Tech IT student 
 
-I enjoy building practical software — from full-stack web apps to systems-level programs. I care about writing clean, readable code and understanding the fundamentals behind the tools I use.
+I enjoy building practical software,from full-stack web apps to systems-level programs. I care about writing clean, readable code and understanding the fundamentals behind the tools I use.
 
 ```
 ```
